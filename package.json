@@ -1,0 +1,29 @@
+{
+  "name": "survival-game-sdk",
+  "version": "1.0.0",
+  "description": "生存类游戏事件SDK，提供角色状态、资源消耗、天气生成、制作配方、营地设施、事件抽取、成就统计7组能力",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "example": "node dist/example.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "survival",
+    "game",
+    "sdk",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "README.md"
+  ]
+}
